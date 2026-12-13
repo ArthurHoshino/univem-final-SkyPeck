@@ -1,0 +1,3 @@
+newmtl FoodPack_Mat
+Kd 1.0 1.0 1.0
+map_Kd FoodPack_Palette.png
